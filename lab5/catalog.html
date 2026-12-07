@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ПАС — Каталог</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__left">
+            <img src="images/logo.jpg" alt="Логотип ПАС" width="50" height="50" class="header__logo">
+            <span class="header__logo-text">П<strong class="header__logo-accent">А</strong>С</span>
+        </div>
+        <nav class="header__nav">
+            <a href="index.html" class="header__link">Главная</a>
+            <a href="catalog.html" class="header__link header__link_active">Каталог</a>
+            <a href="composition.html" class="header__link">Состав</a>
+            <a href="contacts.html" class="header__link">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1 class="page__title">Каталог аптечек</h1>
+        <p class="page__description">Выберите подходящую аптечку для ваших задач</p>
+
+        <section class="catalog">
+            <div class="catalog__grid">
+                <div class="product-card">
+                    <h3 class="product-card__title">Автомобильная</h3>
+                    <p class="product-card__desc">Компактная аптечка для машины. 25 предметов.</p>
+                    <p class="product-card__action"><a href="composition.html" class="btn btn_small">Подробнее</a></p>
+                </div>
+                <div class="product-card">
+                    <h3 class="product-card__title">Домашняя</h3>
+                    <p class="product-card__desc">Полный набор для семьи. 40 предметов.</p>
+                    <p class="product-card__action"><a href="composition.html" class="btn btn_small">Подробнее</a></p>
+                </div>
+                <div class="product-card">
+                    <h3 class="product-card__title">Туристическая</h3>
+                    <p class="product-card__desc">Лёгкая аптечка для походов. 30 предметов.</p>
+                    <p class="product-card__action"><a href="composition.html" class="btn btn_small">Подробнее</a></p>
+                </div>
+                <div class="product-card">
+                    <h3 class="product-card__title">Детская</h3>
+                    <p class="product-card__desc">Мягкие и безопасные средства. 20 предметов.</p>
+                    <p class="product-card__action"><a href="composition.html" class="btn btn_small">Подробнее</a></p>
+                </div>
+            </div>
+
+            <h2 class="catalog__section-title">Сравнение характеристик</h2>
+            <p id="table-status" class="table__status">Загрузка данных...</p>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <td class="table__cell table__cell_left"><strong>Название аптечки</strong></td>
+                        <td class="table__cell table__cell_center"><strong>Количество</strong></td>
+                        <td class="table__cell table__cell_center"><strong>Вес (кг)</strong></td>
+                        <td class="table__cell table__cell_right"><strong>Цена (₽)</strong></td>
+                    </tr>
+                </thead>
+                <tbody id="kits-table-body">
+                    <tr>
+                        <td colspan="4" class="table__cell table__cell_center">Загрузка данных с сервера...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 ПАС. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
