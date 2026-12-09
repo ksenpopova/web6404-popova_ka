@@ -1,0 +1,40 @@
+{
+    "/api/kits": {
+        "get": {
+            "response": [
+                {
+                    "name": "Автомобильная",
+                    "count": 25,
+                    "weight": 0.8,
+                    "price": "1 500"
+                },
+                {
+                    "name": "Домашняя",
+                    "count": 40,
+                    "weight": 1.5,
+                    "price": "2 500"
+                },
+                {
+                    "name": "Туристическая",
+                    "count": 30,
+                    "weight": 1.0,
+                    "price": "2 000"
+                },
+                {
+                    "name": "Детская",
+                    "count": 20,
+                    "weight": 0.6,
+                    "price": "1 800"
+                }
+            ]
+        }
+    },
+    "/api/order": {
+        "post": {
+            "response": {
+                "status": "ok",
+                "message": "Заявка принята сервером"
+            }
+        }
+    }
+}
